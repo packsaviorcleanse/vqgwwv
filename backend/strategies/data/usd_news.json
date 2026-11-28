@@ -1,0 +1,190 @@
+{
+  "_readme": [
+    "High-impact USD events used by the Golden Pocket strategy's news blackout (default: no signals within 30 min either side).",
+    "Edit freely: add or remove rows. 'utc' is what the code reads (ISO, ending in Z); 'et' is for humans.",
+    "Sources: BLS release schedules (bls.gov/schedule/news_release/empSit.htm and cpi.htm) and the Federal Reserve's revised 2027 FOMC calendar (12 Nov 2026). The 26-27 Oct 2027 FOMC is a strategy-only meeting with no policy decision, so it is not listed.",
+    "Dates can move (e.g. a government shutdown). Re-check bls.gov and federalreserve.gov, and extend the list before 2028."
+  ],
+  "events": [
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2026-11-06T13:30Z",
+      "et": "2026-11-06 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2026-11-10T13:30Z",
+      "et": "2026-11-10 08:30 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2026-12-04T13:30Z",
+      "et": "2026-12-04 08:30 ET"
+    },
+    {
+      "event": "FOMC statement",
+      "utc": "2026-12-09T19:00Z",
+      "et": "2026-12-09 14:00 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2026-12-10T13:30Z",
+      "et": "2026-12-10 08:30 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-01-08T13:30Z",
+      "et": "2027-01-08 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-01-13T13:30Z",
+      "et": "2027-01-13 08:30 ET"
+    },
+    {
+      "event": "FOMC statement",
+      "utc": "2027-01-27T19:00Z",
+      "et": "2027-01-27 14:00 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-02-05T13:30Z",
+      "et": "2027-02-05 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-02-11T13:30Z",
+      "et": "2027-02-11 08:30 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-03-05T13:30Z",
+      "et": "2027-03-05 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-03-10T13:30Z",
+      "et": "2027-03-10 08:30 ET"
+    },
+    {
+      "event": "FOMC statement",
+      "utc": "2027-03-17T18:00Z",
+      "et": "2027-03-17 14:00 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-04-02T12:30Z",
+      "et": "2027-04-02 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-04-13T12:30Z",
+      "et": "2027-04-13 08:30 ET"
+    },
+    {
+      "event": "FOMC statement",
+      "utc": "2027-04-28T18:00Z",
+      "et": "2027-04-28 14:00 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-05-07T12:30Z",
+      "et": "2027-05-07 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-05-12T12:30Z",
+      "et": "2027-05-12 08:30 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-06-04T12:30Z",
+      "et": "2027-06-04 08:30 ET"
+    },
+    {
+      "event": "FOMC statement",
+      "utc": "2027-06-09T18:00Z",
+      "et": "2027-06-09 14:00 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-06-10T12:30Z",
+      "et": "2027-06-10 08:30 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-07-02T12:30Z",
+      "et": "2027-07-02 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-07-14T12:30Z",
+      "et": "2027-07-14 08:30 ET"
+    },
+    {
+      "event": "FOMC statement",
+      "utc": "2027-07-28T18:00Z",
+      "et": "2027-07-28 14:00 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-08-06T12:30Z",
+      "et": "2027-08-06 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-08-11T12:30Z",
+      "et": "2027-08-11 08:30 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-09-03T12:30Z",
+      "et": "2027-09-03 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-09-14T12:30Z",
+      "et": "2027-09-14 08:30 ET"
+    },
+    {
+      "event": "FOMC statement",
+      "utc": "2027-09-15T18:00Z",
+      "et": "2027-09-15 14:00 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-10-08T12:30Z",
+      "et": "2027-10-08 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-10-14T12:30Z",
+      "et": "2027-10-14 08:30 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-11-05T12:30Z",
+      "et": "2027-11-05 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-11-10T13:30Z",
+      "et": "2027-11-10 08:30 ET"
+    },
+    {
+      "event": "FOMC statement",
+      "utc": "2027-11-17T19:00Z",
+      "et": "2027-11-17 14:00 ET"
+    },
+    {
+      "event": "NFP (Employment Situation)",
+      "utc": "2027-12-03T13:30Z",
+      "et": "2027-12-03 08:30 ET"
+    },
+    {
+      "event": "CPI",
+      "utc": "2027-12-10T13:30Z",
+      "et": "2027-12-10 08:30 ET"
+    }
+  ]
+}
